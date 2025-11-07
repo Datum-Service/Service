@@ -1,0 +1,46 @@
+# 🔐 Sensitive Files
+.env
+Firebaselogin.json
+datum-service-system-firebase-adminsdk-fbsvc-c2f5678eb2.json
+datum-service-system-firebase-admin.json
+
+# 🐍 Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Python virtual environments
+venv/
+env/
+
+# 🗃 System files
+.DS_Store
+Thumbs.db
+
+# 📂 VSCode settings (optional, if using)
+.vscode/
+
+# 📜 Logs and temp files
+*.log
+*.bak
+*.swp
+*.tmp
+
+# ⚙️ PyInstaller build files
+build/
+dist/
+*.spec
+
+# 💡 Jupyter notebooks (optional)
+.ipynb_checkpoints/
+
+# 🧪 Test output
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+
+# 🚀 Deployment configs (optional)
+*.sqlite3
+instance/
